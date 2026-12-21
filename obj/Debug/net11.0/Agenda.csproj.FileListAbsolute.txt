@@ -1,0 +1,16 @@
+C:\Users\Sebastián\Downloads\Agenda_para_VSCode\bin\Debug\net11.0\Agenda.exe
+C:\Users\Sebastián\Downloads\Agenda_para_VSCode\bin\Debug\net11.0\Agenda.deps.json
+C:\Users\Sebastián\Downloads\Agenda_para_VSCode\bin\Debug\net11.0\Agenda.runtimeconfig.json
+C:\Users\Sebastián\Downloads\Agenda_para_VSCode\bin\Debug\net11.0\Agenda.runtimeconfig.dev.json
+C:\Users\Sebastián\Downloads\Agenda_para_VSCode\bin\Debug\net11.0\Agenda.dll
+C:\Users\Sebastián\Downloads\Agenda_para_VSCode\bin\Debug\net11.0\Agenda.pdb
+C:\Users\Sebastián\Downloads\Agenda_para_VSCode\obj\Debug\net11.0\Agenda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sebastián\Downloads\Agenda_para_VSCode\obj\Debug\net11.0\Agenda.AssemblyInfoInputs.cache
+C:\Users\Sebastián\Downloads\Agenda_para_VSCode\obj\Debug\net11.0\Agenda.AssemblyInfo.cs
+C:\Users\Sebastián\Downloads\Agenda_para_VSCode\obj\Debug\net11.0\Agenda.csproj.CoreCompileInputs.cache
+C:\Users\Sebastián\Downloads\Agenda_para_VSCode\obj\Debug\net11.0\Agenda.dll
+C:\Users\Sebastián\Downloads\Agenda_para_VSCode\obj\Debug\net11.0\refint\Agenda.dll
+C:\Users\Sebastián\Downloads\Agenda_para_VSCode\obj\Debug\net11.0\Agenda.pdb
+C:\Users\Sebastián\Downloads\Agenda_para_VSCode\obj\Debug\net11.0\Agenda.genruntimeconfig.cache
+C:\Users\Sebastián\Downloads\Agenda_para_VSCode\obj\Debug\net11.0\ref\Agenda.dll
+C:\Users\Sebastián\Downloads\Agenda_para_VSCode\obj\Debug\net11.0\Agenda.csproj.Up2Date
